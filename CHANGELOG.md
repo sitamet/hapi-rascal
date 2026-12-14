@@ -1,4 +1,10 @@
 # Change Log
+## 5.0.0
+
+- BREAKING: requires Node.js >= 22 (required by rascal 22).
+- Upgraded rascal to 22, jasmine to 7 and eslint to 10.
+- Upgraded dependencies; `npm audit` reports 0 vulnerabilities.
+
 ## 4.0.5
 
 - Upgraded dependencies.
